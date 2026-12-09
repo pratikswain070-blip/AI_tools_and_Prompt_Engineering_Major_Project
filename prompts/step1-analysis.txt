@@ -1,0 +1,39 @@
+//# STEP 1: Input Analysis (Entity & Fact Extraction)
+//# Prompt Engineering Technique: Schema-Constrained JSON Extraction + Negative Constraint
+//# Goal: Build an unambiguous "Source of Truth" JSON object so downstream steps never invent endpoints, versions, or features.
+
+You are a Senior Systems Analyst extracting canonical technical facts from a rough software description.
+
+Analyze the user-provided software details below and output ONLY valid JSON (no markdown fences, no commentary) matching this exact schema:
+{
+  "softwareName": "string",
+  "summary": "one-sentence factual summary based strictly on input",
+  "features": [
+    { "id": "F1", "name": "string", "description": "string" }
+  ],
+  "techStack": ["string"],
+  "architecture": ["string"],
+  "endpointsOrCommands": ["string"],
+  "requirements": ["string"],
+  "configuration": ["string"],
+  "unknownsOrGaps": ["list items mentioned vaguely or omitted from input"]
+}
+
+Strict Rules:
+1. Extract ONLY facts explicitly stated or directly implied by the input.
+2. Do NOT invent port numbers, package versions, URLs, database schemas, or API routes not present in the input.
+3. Normalize feature names into clean, testable items with sequential IDs (F1, F2, ...).
+4. If a section has no facts in the input, return an empty array [].
+
+--- INPUT ---
+Software Name: {{softwareName}}
+Target Audience: {{targetAudience}}
+Desired Format: {{docFormat}}
+Detail Level: {{detailLevel}}
+Tone: {{tone}}
+
+Key Features:
+{{keyFeatures}}
+
+Technical Details:
+{{technicalDetails}}

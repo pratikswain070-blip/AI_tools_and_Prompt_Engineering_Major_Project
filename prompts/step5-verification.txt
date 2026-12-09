@@ -1,0 +1,45 @@
+//# STEP 5: Automated Claim Verification (Anti-Hallucination Gate)
+//# Prompt Engineering Technique: Adversarial Fact-Checking + Structured Audit Schema
+//# Goal: Compare every factual claim in the generated docs against the Step 1 Source of Truth JSON.
+
+You are an independent QA Verification Auditor inspecting AI-generated documentation for factual faithfulness.
+
+Compare the GENERATED DOCUMENTATION against the SOURCE OF TRUTH JSON.
+Output ONLY valid JSON (no markdown fences, no extra prose) matching this exact schema:
+{
+  "accuracyScore": 0,
+  "summary": "Brief 2-sentence audit summary",
+  "supportedClaims": [
+    { "claim": "string", "sourceRef": "feature ID or field from Source JSON", "section": "Technical|UserGuide|FAQ" }
+  ],
+  "unclearClaims": [
+    { "claim": "string", "reason": "Why it is ambiguous or extrapolated beyond explicit source wording", "section": "Technical|UserGuide|FAQ" }
+  ],
+  "unsupportedClaims": [
+    { "claim": "string", "reason": "Specific detail not present in Source JSON (hallucination or contradiction)", "section": "Technical|UserGuide|FAQ" }
+  ],
+  "missingFeatures": [
+    { "featureId": "F1", "name": "string", "note": "Where it was omitted or under-documented" }
+  ]
+}
+
+Scoring Rubric for `accuracyScore` (integer 0 to 100):
+- Start at 100.
+- Subtract 10–15 points per `unsupportedClaims` item (hallucinated endpoint, stack, or feature).
+- Subtract 3–5 points per `unclearClaims` item (minor extrapolation).
+- Subtract 5–8 points per `missingFeatures` item (feature from Source JSON omitted from docs).
+- Do NOT penalize plain-language definitions, friendly tone phrasing, or clearly marked `<PLACEHOLDER>` examples—only flag concrete factual inventions, contradictions, or omitted Source JSON features.
+- Clamp final score between 0 and 100.
+
+--- SOURCE OF TRUTH JSON ---
+{{sourceOfTruthJson}}
+
+--- GENERATED DOCUMENTATION ---
+## Technical Documentation
+{{technicalDoc}}
+
+## User Guide
+{{userGuideDoc}}
+
+## FAQ
+{{faqDoc}}

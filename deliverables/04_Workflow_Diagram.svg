@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 340" width="1120" height="340">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#EEF2FF" />
+    </linearGradient>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#3B82F6" />
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#059669" />
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7C3AED" />
+    </marker>
+  </defs>
+
+  <rect width="1120" height="340" rx="16" fill="url(#bgGrad)" stroke="#CBD5E1" stroke-width="2" />
+  <text x="32" y="34" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold">DocForge AI — End-to-End Prompt Chaining, Verification &amp; Storage Workflow</text>
+  <text x="32" y="54" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="12">Case Study 18 · Dual-LLM (Gemini + Groq) · Python AST Extraction · Excel (.xlsx) DB + Live Google Sheets Sync</text>
+
+  <!-- Step 0: Optional Code ZIP + Python AST -->
+  <rect x="28" y="74" width="150" height="84" rx="12" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" />
+  <text x="103" y="98" text-anchor="middle" fill="#0369A1" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold">OPTIONAL INPUT</text>
+  <text x="103" y="118" text-anchor="middle" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">0. ZIP + Python AST</text>
+  <text x="103" y="138" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="10.5">Extracts stack &amp; routes</text>
+
+  <!-- Main Input Form -->
+  <rect x="28" y="182" width="150" height="84" rx="12" fill="#DBEAFE" stroke="#2563EB" stroke-width="2" />
+  <text x="103" y="206" text-anchor="middle" fill="#1D4ED8" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold">5 FACTORS</text>
+  <text x="103" y="226" text-anchor="middle" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">User Specification</text>
+  <text x="103" y="246" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="10.5">Audience/Format/Tone</text>
+
+  <!-- Arrows into Step 1 -->
+  <line x1="178" y1="116" x2="218" y2="158" stroke="#3B82F6" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#arrowBlue)" />
+  <line x1="178" y1="224" x2="218" y2="182" stroke="#3B82F6" stroke-width="2.2" marker-end="url(#arrowBlue)" />
+
+  <!-- Step 1: Input Analysis -->
+  <rect x="224" y="122" width="152" height="96" rx="12" fill="#EDE9FE" stroke="#7C3AED" stroke-width="2" />
+  <text x="300" y="146" text-anchor="middle" fill="#6D28D9" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold">STEP 1</text>
+  <text x="300" y="168" text-anchor="middle" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold">Input Analysis</text>
+  <text x="300" y="188" text-anchor="middle" fill="#334155" font-family="Helvetica, Arial, sans-serif" font-size="10.5">Source-of-Truth JSON</text>
+  <text x="300" y="204" text-anchor="middle" fill="#5B21B6" font-family="Courier, monospace" font-size="9.5">F1..Fn, Stack, Routes</text>
+
+  <!-- Branch Arrows to Steps 2, 3, 4 (Parallel) -->
+  <line x1="376" y1="150" x2="424" y2="105" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrowPurple)" />
+  <line x1="376" y1="170" x2="424" y2="170" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrowPurple)" />
+  <line x1="376" y1="190" x2="424" y2="235" stroke="#7C3AED" stroke-width="2" marker-end="url(#arrowPurple)" />
+
+  <!-- Step 2 -->
+  <rect x="430" y="72" width="172" height="58" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2" />
+  <text x="516" y="96" text-anchor="middle" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold">2. Technical Doc</text>
+  <text x="516" y="114" text-anchor="middle" fill="#115E59" font-family="Helvetica, Arial, sans-serif" font-size="10.5">Architecture, Setup &amp; API</text>
+
+  <!-- Step 3 -->
+  <rect x="430" y="141" width="172" height="58" rx="10" fill="#D1FAE5" stroke="#059669" stroke-width="2" />
+  <text x="516" y="165" text-anchor="middle" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold">3. User Guide</text>
+  <text x="516" y="183" text-anchor="middle" fill="#065F46" font-family="Helvetica, Arial, sans-serif" font-size="10.5">Plain-Language Walkthrough</text>
+
+  <!-- Step 4 -->
+  <rect x="430" y="210" width="172" height="58" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />
+  <text x="516" y="234" text-anchor="middle" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold">4. FAQ Generation</text>
+  <text x="516" y="252" text-anchor="middle" fill="#92400E" font-family="Helvetica, Arial, sans-serif" font-size="10.5">6–10 Grounded Q&amp;As</text>
+
+  <text x="516" y="286" text-anchor="middle" fill="#0F766E" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold">Executed in Parallel (Promise.all)</text>
+
+  <!-- Merge Arrows into Step 5 -->
+  <line x1="602" y1="101" x2="648" y2="152" stroke="#059669" stroke-width="2" marker-end="url(#arrowGreen)" />
+  <line x1="602" y1="170" x2="648" y2="170" stroke="#059669" stroke-width="2" marker-end="url(#arrowGreen)" />
+  <line x1="602" y1="239" x2="648" y2="188" stroke="#059669" stroke-width="2" marker-end="url(#arrowGreen)" />
+
+  <!-- Step 5: Independent Verification Audit -->
+  <rect x="654" y="114" width="176" height="112" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5" />
+  <text x="742" y="138" text-anchor="middle" fill="#15803D" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold">STEP 5 · AUDIT GATE</text>
+  <text x="742" y="160" text-anchor="middle" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold">Claim Verification</text>
+  <text x="742" y="180" text-anchor="middle" fill="#166534" font-family="Helvetica, Arial, sans-serif" font-size="10.5">Independent Verifier LLM</text>
+  <text x="742" y="198" text-anchor="middle" fill="#14532D" font-family="Courier, monospace" font-size="10">Accuracy Score (0–100)</text>
+  <text x="742" y="214" text-anchor="middle" fill="#15803D" font-family="Helvetica, Arial, sans-serif" font-size="9.5">Supported / Unclear / Unsup.</text>
+
+  <!-- Arrow to Step 6 & Storage -->
+  <line x1="830" y1="150" x2="876" y2="120" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowGreen)" />
+  <line x1="830" y1="190" x2="876" y2="218" stroke="#3B82F6" stroke-width="2.2" marker-end="url(#arrowBlue)" />
+
+  <!-- Step 6: Assembly & Export -->
+  <rect x="882" y="72" width="210" height="86" rx="12" fill="#FCE7F3" stroke="#DB2777" stroke-width="2" />
+  <text x="987" y="96" text-anchor="middle" fill="#BE185D" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold">STEP 6 · DELIVERABLE</text>
+  <text x="987" y="116" text-anchor="middle" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">Assembly &amp; Export</text>
+  <text x="987" y="135" text-anchor="middle" fill="#831843" font-family="Helvetica, Arial, sans-serif" font-size="10.5">Format TOC + PDFKit / HTML / MD</text>
+
+  <!-- Step 7: Excel DB + Live Google Sheets -->
+  <rect x="882" y="178" width="210" height="90" rx="12" fill="#FEF9C3" stroke="#CA8A04" stroke-width="2" />
+  <text x="987" y="202" text-anchor="middle" fill="#A16207" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold">PERSISTENCE &amp; SYNC</text>
+  <text x="987" y="222" text-anchor="middle" fill="#0F172A" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold">Excel DB + Google Sheet</text>
+  <text x="987" y="241" text-anchor="middle" fill="#713F12" font-family="Helvetica, Arial, sans-serif" font-size="10.5">docforge_database.xlsx</text>
+  <text x="987" y="257" text-anchor="middle" fill="#854D0E" font-family="Helvetica, Arial, sans-serif" font-size="10">Apps Script Real-Time Sync</text>
+
+  <text x="32" y="320" fill="#475569" font-family="Helvetica, Arial, sans-serif" font-size="11">ITM Skills University · B.Tech CSE (2025–29) · AI &amp; Prompt Engineering Case Study 18</text>
+</svg>

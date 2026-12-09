@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment
+.env
+server/.env
+.env.local
+
+# Build outputs
+client/dist/
+dist/
+
+# Runtime data & generated batch files
+server/data/*.json
+server/data/*.xlsx
+!server/data/.gitkeep
+generated/*
+!generated/.gitkeep
+
+# Logs & OS
+*.log
+.DS_Store
+__pycache__/
+*.pyc

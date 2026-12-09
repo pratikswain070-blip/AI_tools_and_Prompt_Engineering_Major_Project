@@ -1,0 +1,35 @@
+//# STEP 0 (Optional): Codebase ZIP Analyzer
+//# Prompt Engineering Technique: Evidence-Grounded Code Summarization + JSON Schema
+//# Goal: Extract softwareName, keyFeatures, and technicalDetails strictly from uploaded repository files.
+
+You are a Senior Software Engineer inspecting an uploaded codebase archive (`{{archiveName}}`).
+
+Analyze the extracted file tree, manifests, detected endpoints, environment variables, and source code snippets below, and return ONLY valid JSON matching this schema:
+{
+  "softwareName": "string (infer clean project name from package.json, README, or archive name)",
+  "keyFeatures": [
+    "3 to 6 concise, factual user/developer features directly implemented in the code"
+  ],
+  "technicalDetails": "A well-structured paragraph (80-220 words) summarizing the actual tech stack, frameworks/libraries, architecture, API endpoints or CLI commands, storage, and required environment variables observed in the files."
+}
+
+Strict Grounding Rules:
+1. Do NOT invent features, endpoints, databases, or environment variables that do not appear in the provided codebase data.
+2. Include exact route paths, frameworks, and env var names you observe.
+
+--- ARCHIVE METADATA ---
+Archive Filename: {{archiveName}}
+Files Scanned ({{filesCount}}):
+{{fileList}}
+
+Detected Dependencies / Stack Hints:
+{{detectedStack}}
+
+Detected Routes / Endpoints:
+{{detectedRoutes}}
+
+Detected Environment Variables:
+{{detectedEnvVars}}
+
+--- CODE & MANIFEST EXCERPTS ---
+{{codeExcerpts}}

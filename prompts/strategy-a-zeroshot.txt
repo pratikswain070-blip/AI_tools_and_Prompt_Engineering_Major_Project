@@ -1,0 +1,17 @@
+//# STRATEGY A: Basic Zero-Shot Prompt
+//# Prompt Engineering Technique: Minimal Zero-Shot Baseline
+//# Purpose: Baseline comparison showing how an under-specified prompt behaves (often lacks structure, depth control, or strict grounding).
+
+Write {{docFormat}} documentation for {{softwareName}}.
+
+Audience: {{targetAudience}}
+Detail level: {{detailLevel}}
+Tone: {{tone}}
+
+Features:
+{{keyFeatures}}
+
+Technical details:
+{{technicalDetails}}
+
+Include technical overview, usage instructions, and FAQs.

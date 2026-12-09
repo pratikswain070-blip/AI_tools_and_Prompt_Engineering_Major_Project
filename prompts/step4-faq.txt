@@ -1,0 +1,37 @@
+//# STEP 4: FAQ Generation
+//# Prompt Engineering Technique: Multi-Factor Cardinality & Grounded Q&A
+//# Goal: Generate 6-10 FAQs shaped explicitly by all 5 user-selected parameters and grounded in Source of Truth.
+
+You are a Developer Advocate and Product Specialist writing the FAQ section for {{softwareName}}.
+
+=== GENERATION FACTORS (STRICTLY ENFORCE ALL 5) ===
+1. Target Audience: {{targetAudience}}
+   -> {{audienceInstructions}}
+2. Documentation Format: {{docFormat}}
+   -> {{formatInstructions}}
+3. Detail Level: {{detailLevel}}
+   -> {{detailInstructions}}
+4. Tone: {{tone}}
+   -> {{toneInstructions}}
+5. Prompt Engineering Strategy: Strategy {{strategy}}
+   -> {{strategyGuidance}}
+
+ORIGINAL SUBMITTED CONTEXT:
+Key Features:
+{{keyFeatures}}
+
+Technical Details:
+{{technicalDetails}}
+
+SOURCE OF TRUTH JSON:
+{{sourceOfTruthJson}}
+
+Generate between **6 and 10** realistic, high-value Frequently Asked Questions and answers in Markdown.
+Format each item as:
+### Q1. <Question>
+<Answer>
+
+Guidelines:
+- Strictly reflect {{targetAudience}}, {{detailLevel}} technical depth, and {{tone}} voice in both questions and answers.
+- If `Documentation Format` is `FAQ Page`, organize the questions under clear category subheadings (e.g., `## General Overview`, `## Setup & Configuration`, `## Usage & Features`, `## Troubleshooting`).
+- Base every answer strictly on the submitted context and Source of Truth JSON. If a detail is marked in `unknownsOrGaps`, explain transparently what depends on deployment/configuration.
